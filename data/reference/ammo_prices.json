@@ -2,11 +2,11 @@
  "schema": "ammo-price-daily",
  "currency": "哈夫币",
  "window": {
-  "from": "2026-12-10",
-  "to": "2026-12-10",
+  "from": "2026-12-11",
+  "to": "2026-12-11",
   "days": 1
  },
- "updated_at": "2026-12-10",
+ "updated_at": "2026-12-11",
  "source": "orzice 三角洲小涛查 · 弹药页交易行实时价（泛口径条目按官方目录口径+名称全等唯一匹配）",
  "note": "自动维护：每日 GitHub Actions 抓取 orzice 小涛查实时价；交易行无报价/匹配不上官方目录的弹药为 null（渲染为 —，含赛季限定弹），note 记多源价，非官方数据仅供参考",
  "ammo": [
@@ -29,7 +29,8 @@
    "caliber": "5.56x45mm",
    "name": "M855",
    "penetration_level": 3,
-   "price_daily": 391
+   "price_daily": 376,
+   "note": "orzice 5.56x45mm M855=391; 5.56x45mm M855=376"
   },
   {
    "ammo_item_id": "37100300002",
@@ -43,7 +44,8 @@
    "caliber": "5.56x45mm",
    "name": "M855A1",
    "penetration_level": 4,
-   "price_daily": 1131
+   "price_daily": 1071,
+   "note": "orzice 5.56x45mm M855A1=1131; 5.56x45mm M855A1=1071"
   },
   {
    "ammo_item_id": "37100400002",
@@ -57,7 +59,7 @@
    "caliber": "5.56x45mm",
    "name": "CINDER",
    "penetration_level": 4,
-   "price_daily": 1500
+   "price_daily": 1450
   },
   {
    "ammo_item_id": "37100500001",
@@ -85,14 +87,16 @@
    "caliber": "7.62x39mm",
    "name": "PS",
    "penetration_level": 3,
-   "price_daily": 446
+   "price_daily": 401,
+   "note": "orzice 7.62x39mm PS=416; 7.62x39mm PS=401"
   },
   {
    "ammo_item_id": "37110400001",
    "caliber": "7.62x39mm",
    "name": "BP",
    "penetration_level": 4,
-   "price_daily": 1226
+   "price_daily": 1086,
+   "note": "orzice 7.62x39mm BP=1121; 7.62x39mm BP=1086"
   },
   {
    "ammo_item_id": "37110400002",
@@ -106,7 +110,8 @@
    "caliber": "7.62x39mm",
    "name": "AP",
    "penetration_level": 5,
-   "price_daily": 4671
+   "price_daily": 4746,
+   "note": "orzice 7.62x39mm AP=4746; 7.62x39mm AP=4971"
   },
   {
    "ammo_item_id": "37110500002",
@@ -120,7 +125,8 @@
    "caliber": "5.45x39mm",
    "name": "PRS",
    "penetration_level": 1,
-   "price_daily": 40
+   "price_daily": 40,
+   "note": "orzice 5.45x39mm PRS=40; 5.45x39mm PRS=40"
   },
   {
    "ammo_item_id": "37120200001",
@@ -134,14 +140,14 @@
    "caliber": "5.45x39mm",
    "name": "PS",
    "penetration_level": 3,
-   "price_daily": 354
+   "price_daily": 324
   },
   {
    "ammo_item_id": "37120400001",
    "caliber": "5.45x39mm",
    "name": "BT",
    "penetration_level": 4,
-   "price_daily": 1466
+   "price_daily": 1491
   },
   {
    "ammo_item_id": "37120400002",
@@ -169,7 +175,7 @@
    "caliber": "5.45x39mm",
    "name": "BS",
    "penetration_level": 5,
-   "price_daily": 4089
+   "price_daily": 4254
   },
   {
    "ammo_item_id": "37120500003",
@@ -211,7 +217,7 @@
    "caliber": "5.8x42mm",
    "name": "DVC12",
    "penetration_level": 5,
-   "price_daily": 4655
+   "price_daily": 4795
   },
   {
    "ammo_item_id": "37130500002",
@@ -225,7 +231,8 @@
    "caliber": "9x39mm",
    "name": "SP5",
    "penetration_level": 3,
-   "price_daily": 424
+   "price_daily": 424,
+   "note": "orzice 9x39mm SP5=444; 9x39mm SP5=424"
   },
   {
    "ammo_item_id": "37140300002",
@@ -239,7 +246,7 @@
    "caliber": "9x39mm",
    "name": "SP6",
    "penetration_level": 4,
-   "price_daily": 1481
+   "price_daily": 1521
   },
   {
    "ammo_item_id": "37140400002",
@@ -267,8 +274,7 @@
    "caliber": "6.8x51mm",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 1484,
-   "note": "orzice 6.8x51mm FMJ=1529; 6.8x51mm FMJ=1484"
+   "price_daily": 1439
   },
   {
    "ammo_item_id": "37150400002",
@@ -282,8 +288,8 @@
    "caliber": "6.8x51mm",
    "name": "Hybrid",
    "penetration_level": 5,
-   "price_daily": 4599,
-   "note": "orzice 6.8x51mm Hybrid=4599; 6.8x51mm Hybrid=4789"
+   "price_daily": 4694,
+   "note": "orzice 6.8x51mm Hybrid=4694; 6.8x51mm Hybrid=4789"
   },
   {
    "ammo_item_id": "37150500002",
@@ -304,60 +310,59 @@
    "caliber": "12.7x55",
    "name": "PS12A",
    "penetration_level": 3,
-   "price_daily": 484
+   "price_daily": 519
   },
   {
    "ammo_item_id": "37160400001",
    "caliber": "12.7x55",
    "name": "PS12",
    "penetration_level": 4,
-   "price_daily": 1177
+   "price_daily": 1262,
+   "note": "orzice 12.7x55mm PS12=1262; 12.7x55mm PS12=1262"
   },
   {
    "ammo_item_id": "37160400002",
    "caliber": "12.7x55",
    "name": "PD12双头弹",
    "penetration_level": 4,
-   "price_daily": 2967
+   "price_daily": 2967,
+   "note": "orzice 12.7x55mm PD12双头弹=2967; 12.7x55mm PD12双头弹=3167"
   },
   {
    "ammo_item_id": "37160500001",
    "caliber": "12.7x55",
    "name": "PS12B",
    "penetration_level": 5,
-   "price_daily": 4603
+   "price_daily": 4963
   },
   {
    "ammo_item_id": "37170200001",
    "caliber": "7.62x51mm",
    "name": "Ultra Nosler",
    "penetration_level": 2,
-   "price_daily": 114,
-   "note": "orzice 7.62x51mm Ultra Nosler=114; 7.62x51mm Ultra Nosler=124"
+   "price_daily": 114
   },
   {
    "ammo_item_id": "37170300001",
    "caliber": "7.62x51mm",
    "name": "BPZ",
    "penetration_level": 3,
-   "price_daily": 114,
-   "note": "orzice 7.62x51mm BPZ=114; 7.62x51mm BPZ=428"
+   "price_daily": 428
   },
   {
    "ammo_item_id": "37170400001",
    "caliber": "7.62x51mm",
    "name": "M80",
    "penetration_level": 4,
-   "price_daily": 408,
-   "note": "orzice 7.62x51mm M80=408; 7.62x51mm M80=978"
+   "price_daily": 938
   },
   {
    "ammo_item_id": "37170500001",
    "caliber": "7.62x51mm",
    "name": "M62",
    "penetration_level": 5,
-   "price_daily": 1018,
-   "note": "orzice 7.62x51mm M62=1018; 7.62x51mm M62=5867"
+   "price_daily": 5867,
+   "note": "orzice 7.62x51mm M62=5867; 7.62x51mm M62=5967"
   },
   {
    "ammo_item_id": "37170500002",
@@ -378,16 +383,16 @@
    "caliber": "7.62x54R",
    "name": "T46M",
    "penetration_level": 3,
-   "price_daily": 382,
-   "note": "orzice 7.62x54R T46M=422; 7.62x54R T46M=382"
+   "price_daily": 422,
+   "note": "orzice 7.62x54R T46M=422; 7.62x54R T46M=422"
   },
   {
    "ammo_item_id": "37180400001",
    "caliber": "7.62x54R",
    "name": "LPS",
    "penetration_level": 4,
-   "price_daily": 1530,
-   "note": "orzice 7.62x54R LPS=1530; 7.62x54R LPS=1530"
+   "price_daily": 1490,
+   "note": "orzice 7.62x54R LPS=1490; 7.62x54R LPS=1490"
   },
   {
    "ammo_item_id": "37180500001",
@@ -395,7 +400,7 @@
    "name": "BT",
    "penetration_level": 5,
    "price_daily": 4894,
-   "note": "orzice 7.62x54R BT=5014; 7.62x54R BT=4894"
+   "note": "orzice 7.62x54R BT=5254; 7.62x54R BT=4894"
   },
   {
    "ammo_item_id": "37180600001",
@@ -437,29 +442,29 @@
    "caliber": ".45ACP",
    "name": "FMJ",
    "penetration_level": 3,
-   "price_daily": 476
+   "price_daily": 371
   },
   {
    "ammo_item_id": "37190400001",
    "caliber": ".45ACP",
    "name": "AP",
    "penetration_level": 4,
-   "price_daily": 1540
+   "price_daily": 1470
   },
   {
    "ammo_item_id": "37190500001",
    "caliber": ".45ACP",
    "name": "Super",
    "penetration_level": 5,
-   "price_daily": 4352
+   "price_daily": 4742
   },
   {
    "ammo_item_id": "37200000001",
    "caliber": "9x19mm",
    "name": "RIP",
    "penetration_level": 0,
-   "price_daily": 351,
-   "note": "orzice 9x19mm RIP=351; 9x19mm RIP=758"
+   "price_daily": 718,
+   "note": "orzice 9x19mm RIP=718; 9x19mm RIP=758"
   },
   {
    "ammo_item_id": "37200000002",
@@ -473,16 +478,16 @@
    "caliber": "9x19mm",
    "name": "PSO",
    "penetration_level": 1,
-   "price_daily": 32,
-   "note": "orzice 9x19mm PSO=85; 9x19mm PSO=32"
+   "price_daily": 30,
+   "note": "orzice 9x19mm PSO=88; 9x19mm PSO=30"
   },
   {
    "ammo_item_id": "37200200001",
    "caliber": "9x19mm",
    "name": "Pst",
    "penetration_level": 2,
-   "price_daily": 85,
-   "note": "orzice 9x19mm Pst=718; 9x19mm Pst=85"
+   "price_daily": 32,
+   "note": "orzice 9x19mm Pst=32; 9x19mm Pst=85"
   },
   {
    "ammo_item_id": "37200300001",
@@ -490,15 +495,15 @@
    "name": "AP6.3",
    "penetration_level": 3,
    "price_daily": 321,
-   "note": "orzice 9x19mm AP6.3=1306; 9x19mm AP6.3=321"
+   "note": "orzice 9x19mm AP6.3=321; 9x19mm AP6.3=321"
   },
   {
    "ammo_item_id": "37200400001",
    "caliber": "9x19mm",
    "name": "PBP",
    "penetration_level": 4,
-   "price_daily": 1396,
-   "note": "orzice 9x19mm PBP=6637; 9x19mm PBP=1396"
+   "price_daily": 1246,
+   "note": "orzice 9x19mm PBP=1246; 9x19mm PBP=1366"
   },
   {
    "ammo_item_id": "37200500002",
@@ -512,7 +517,7 @@
    "caliber": "5.7x28mm",
    "name": "R37.F",
    "penetration_level": 0,
-   "price_daily": 38
+   "price_daily": 557
   },
   {
    "ammo_item_id": "37210100001",
@@ -533,7 +538,7 @@
    "caliber": "5.7x28mm",
    "name": "L191",
    "penetration_level": 3,
-   "price_daily": 97
+   "price_daily": 390
   },
   {
    "ammo_item_id": "37210300002",
@@ -547,7 +552,7 @@
    "caliber": "5.7x28mm",
    "name": "SS193",
    "penetration_level": 4,
-   "price_daily": 405
+   "price_daily": 1533
   },
   {
    "ammo_item_id": "37210400002",
@@ -561,35 +566,39 @@
    "caliber": "5.7x28mm",
    "name": "SS190",
    "penetration_level": 5,
-   "price_daily": 4637
+   "price_daily": 4507,
+   "note": "orzice 5.7x28mm SS190=4637; 5.7x28mm SS190=4507"
   },
   {
    "ammo_item_id": "37220000001",
    "caliber": ".357 Magnum",
    "name": "9号霰射“鼠蛋”",
    "penetration_level": 0,
-   "price_daily": 253
+   "price_daily": 258,
+   "note": "orzice .357 Magnum 9号霰射\"鼠弹\"=258; .357 Magnum 9号霰射\"鼠弹\"=258"
   },
   {
    "ammo_item_id": "37220200001",
    "caliber": ".357 Magnum",
    "name": "HP",
    "penetration_level": 2,
-   "price_daily": 162
+   "price_daily": 162,
+   "note": "orzice .357 Magnum HP=162; .357 Magnum HP=162"
   },
   {
    "ammo_item_id": "37220300001",
    "caliber": ".357 Magnum",
    "name": "JHP",
    "penetration_level": 3,
-   "price_daily": 399
+   "price_daily": 419,
+   "note": "orzice .357 Magnum JHP=439; .357 Magnum JHP=419"
   },
   {
    "ammo_item_id": "37220400001",
    "caliber": ".357 Magnum",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 500
+   "price_daily": 545
   },
   {
    "ammo_item_id": "37230200001",
@@ -603,14 +612,15 @@
    "caliber": ".50AE",
    "name": "JHP",
    "penetration_level": 3,
-   "price_daily": 444
+   "price_daily": 464
   },
   {
    "ammo_item_id": "37230400001",
    "caliber": ".50AE",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 650
+   "price_daily": 605,
+   "note": "orzice .50 AE FMJ=650; .50 AE FMJ=605"
   },
   {
    "ammo_item_id": "37230500001",
@@ -638,7 +648,8 @@
    "caliber": "12Gauge",
    "name": "独头RIP",
    "penetration_level": 0,
-   "price_daily": 118
+   "price_daily": 133,
+   "note": "orzice 12 Gauge独头 RIP=133; 12 Gauge独头 RIP=133"
   },
   {
    "ammo_item_id": "37250100001",
@@ -659,29 +670,29 @@
    "caliber": "12Gauge",
    "name": "箭型弹",
    "penetration_level": 3,
-   "price_daily": 448,
-   "note": "orzice 12 Gauge DART=520; 12 Gauge 箭形弹=448"
+   "price_daily": 463,
+   "note": "orzice 12 Gauge 箭形弹=478; 12 Gauge 箭形弹=463; 12 Gauge DART=520"
   },
   {
    "ammo_item_id": "37250300002",
    "caliber": "12Gauge",
    "name": "独头FTX",
    "penetration_level": 3,
-   "price_daily": 519
+   "price_daily": 479
   },
   {
    "ammo_item_id": "37250400002",
    "caliber": "12Gauge",
    "name": "独头AP-20",
    "penetration_level": 4,
-   "price_daily": 631
+   "price_daily": 591
   },
   {
    "ammo_item_id": "37250400003",
    "caliber": "12Gauge",
    "name": "龙息弹",
    "penetration_level": 0,
-   "price_daily": 1600
+   "price_daily": 1560
   },
   {
    "ammo_item_id": "37250400004",
@@ -709,7 +720,7 @@
    "caliber": "4.6x30mm",
    "name": "FMJ SX",
    "penetration_level": 4,
-   "price_daily": 1020
+   "price_daily": 995
   },
   {
    "ammo_item_id": "37260400002",
@@ -723,7 +734,8 @@
    "caliber": "4.6x30mm",
    "name": "AP SX",
    "penetration_level": 5,
-   "price_daily": 3777
+   "price_daily": 3777,
+   "note": "orzice 4.6x30mm AP SX=3832; 4.6x30mm AP SX=3777"
   },
   {
    "ammo_item_id": "37260500002",
@@ -737,21 +749,21 @@
    "caliber": "",
    "name": "玻纤柳叶箭矢",
    "penetration_level": 3,
-   "price_daily": 619
+   "price_daily": 589
   },
   {
    "ammo_item_id": "37270400001",
    "caliber": "",
    "name": "碳纤维刺骨箭矢",
    "penetration_level": 4,
-   "price_daily": 1784
+   "price_daily": 1714
   },
   {
    "ammo_item_id": "37270500001",
    "caliber": "",
    "name": "碳纤维穿甲箭矢",
    "penetration_level": 5,
-   "price_daily": 5359
+   "price_daily": 5214
   },
   {
    "ammo_item_id": "37270500002",
@@ -765,7 +777,7 @@
    "caliber": ".300BLK",
    "name": "V-Max",
    "penetration_level": 3,
-   "price_daily": 317
+   "price_daily": 332
   },
   {
    "ammo_item_id": "37280300002",
@@ -779,7 +791,7 @@
    "caliber": ".300BLK",
    "name": "BCP-FMJ",
    "penetration_level": 4,
-   "price_daily": 1302
+   "price_daily": 1372
   },
   {
    "ammo_item_id": "37280400002",
@@ -793,14 +805,14 @@
    "caliber": ".300BLK",
    "name": "TIV",
    "penetration_level": 4,
-   "price_daily": 1477
+   "price_daily": 1512
   },
   {
    "ammo_item_id": "37280500001",
    "caliber": ".300BLK",
    "name": "TAC-TX",
    "penetration_level": 5,
-   "price_daily": 4818
+   "price_daily": 4968
   },
   {
    "ammo_item_id": "37280500003",
@@ -814,7 +826,7 @@
    "caliber": "45-70 Govt",
    "name": "RN",
    "penetration_level": 0,
-   "price_daily": 464
+   "price_daily": 404
   },
   {
    "ammo_item_id": "37290400001",
@@ -828,7 +840,7 @@
    "caliber": "45-70 Govt",
    "name": "FTX",
    "penetration_level": 5,
-   "price_daily": 4115
+   "price_daily": 3975
   },
   {
    "ammo_item_id": "37300600001",
