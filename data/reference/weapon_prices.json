@@ -2,11 +2,11 @@
  "schema": "weapon-price-daily",
  "currency": "哈夫币",
  "window": {
-  "from": "2026-12-14",
-  "to": "2026-12-14",
+  "from": "2026-12-15",
+  "to": "2026-12-15",
   "days": 1
  },
- "updated_at": "2026-12-14",
+ "updated_at": "2026-12-15",
  "source": "orzice 三角洲小涛查 · 战备页交易行实时价（本体裸枪当日价）",
  "note": "自动维护：每日 GitHub Actions 抓取 orzice 小涛查实时价；交易行无报价的枪械为 null（渲染为 —），变体共用本体价（配件价不计入），非官方数据仅供参考",
  "weapons": [
@@ -15,14 +15,14 @@
    "name": "M4A1",
    "category": "突击步枪",
    "caliber": "5.56x45mm",
-   "price_daily": 102098
+   "price_daily": 99003
   },
   {
    "weapon_id": "18010000006",
    "name": "AKM",
    "category": "突击步枪",
    "caliber": "7.62x39mm",
-   "price_daily": 75102
+   "price_daily": 72097
   },
   {
    "weapon_id": "18010000008",
@@ -36,14 +36,14 @@
    "name": "AKS-74U",
    "category": "突击步枪",
    "caliber": "5.45x39mm",
-   "price_daily": 12068
+   "price_daily": 12058
   },
   {
    "weapon_id": "18010000012",
    "name": "ASh-12",
    "category": "突击步枪",
    "caliber": "12.7x55",
-   "price_daily": 261346
+   "price_daily": 245341
   },
   {
    "weapon_id": "18010000013",
@@ -57,14 +57,14 @@
    "name": "M16A4",
    "category": "突击步枪",
    "caliber": "5.56x45mm",
-   "price_daily": 11780
+   "price_daily": 10750
   },
   {
    "weapon_id": "18010000015",
    "name": "AUG",
    "category": "突击步枪",
    "caliber": "5.56x45mm",
-   "price_daily": 100894
+   "price_daily": 97834
   },
   {
    "weapon_id": "18010000016",
@@ -92,14 +92,14 @@
    "name": "SCAR-H",
    "category": "突击步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 114370
+   "price_daily": 117380
   },
   {
    "weapon_id": "18010000023",
    "name": "G3",
    "category": "突击步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 50012
+   "price_daily": 51577
   },
   {
    "weapon_id": "18010000024",
@@ -113,7 +113,7 @@
    "name": "CAR-15",
    "category": "突击步枪",
    "caliber": "5.56x45mm",
-   "price_daily": 10768
+   "price_daily": 12304
   },
   {
    "weapon_id": "18010000037",
@@ -127,14 +127,14 @@
    "name": "腾龙",
    "category": "突击步枪",
    "caliber": "5.8x42mm",
-   "price_daily": 93132
+   "price_daily": 99142
   },
   {
    "weapon_id": "18010000040",
    "name": "K437",
    "category": "突击步枪",
    "caliber": ".300BLK",
-   "price_daily": 267154
+   "price_daily": 272499
   },
   {
    "weapon_id": "18010000042",
@@ -148,7 +148,7 @@
    "name": "MK47",
    "category": "突击步枪",
    "caliber": "7.62x39mm",
-   "price_daily": 154646
+   "price_daily": 159981
   },
   {
    "weapon_id": "18010000044",
@@ -169,7 +169,7 @@
    "name": "RM277",
    "category": "突击步枪",
    "caliber": "6.8x51mm",
-   "price_daily": 108890
+   "price_daily": 105865
   },
   {
    "weapon_id": "18010000051",
@@ -183,7 +183,7 @@
    "name": "AN94突击步枪",
    "category": "突击步枪",
    "caliber": "5.45x39mm",
-   "price_daily": 105477
+   "price_daily": 102462
   },
   {
    "weapon_id": "18020000001",
@@ -197,14 +197,14 @@
    "name": "P90",
    "category": "冲锋枪",
    "caliber": "5.7x28mm",
-   "price_daily": 57905
+   "price_daily": 54855
   },
   {
    "weapon_id": "18020000003",
    "name": "Vector",
    "category": "冲锋枪",
    "caliber": ".45ACP",
-   "price_daily": 177300
+   "price_daily": 161655
   },
   {
    "weapon_id": "18020000004",
@@ -225,7 +225,7 @@
    "name": "SMG-45",
    "category": "冲锋枪",
    "caliber": ".45ACP",
-   "price_daily": 42656
+   "price_daily": 50281
   },
   {
    "weapon_id": "18020000008",
@@ -239,21 +239,21 @@
    "name": "勇士",
    "category": "冲锋枪",
    "caliber": "9x19mm",
-   "price_daily": 38035
+   "price_daily": 41085
   },
   {
    "weapon_id": "18020000010",
    "name": "MP7",
    "category": "冲锋枪",
    "caliber": "4.6x30mm",
-   "price_daily": 172085
+   "price_daily": 166870
   },
   {
    "weapon_id": "18020000011",
    "name": "QCQ171",
    "category": "冲锋枪",
    "caliber": "9x19mm",
-   "price_daily": 109023
+   "price_daily": 99933
   },
   {
    "weapon_id": "18020000012",
@@ -267,7 +267,7 @@
    "name": "汤姆逊冲锋枪",
    "category": "冲锋枪",
    "caliber": ".45ACP",
-   "price_daily": 44055
+   "price_daily": 50135
   },
   {
    "weapon_id": "18030000001",
@@ -281,35 +281,35 @@
    "name": "S12K霰弹枪",
    "category": "",
    "caliber": "12Gauge",
-   "price_daily": 31915
+   "price_daily": 40875
   },
   {
    "weapon_id": "18030000004",
    "name": "M870霰弹枪",
    "category": "",
    "caliber": "12Gauge",
-   "price_daily": 5000
+   "price_daily": 4800
   },
   {
    "weapon_id": "18030000005",
    "name": "725双管霰弹枪",
    "category": "",
    "caliber": "12Gauge",
-   "price_daily": 25515
+   "price_daily": 30635
   },
   {
    "weapon_id": "18030000006",
    "name": "FS-12霰弹枪",
    "category": "",
    "caliber": "12Gauge",
-   "price_daily": 49140
+   "price_daily": 64260
   },
   {
    "weapon_id": "18040000001",
    "name": "PKM",
    "category": "轻机枪",
    "caliber": "7.62x54R",
-   "price_daily": 75993
+   "price_daily": 79033
   },
   {
    "weapon_id": "18040000002",
@@ -323,7 +323,7 @@
    "name": "M250",
    "category": "轻机枪",
    "caliber": "6.8x51mm",
-   "price_daily": 240429
+   "price_daily": 245774
   },
   {
    "weapon_id": "18040000004",
@@ -337,63 +337,63 @@
    "name": "Mini-14",
    "category": "精确射手步枪",
    "caliber": "5.56x45mm",
-   "price_daily": 36928
+   "price_daily": 39668
   },
   {
    "weapon_id": "18050000003",
    "name": "VSS",
    "category": "精确射手步枪",
    "caliber": "9x39mm",
-   "price_daily": 48488
+   "price_daily": 43463
   },
   {
    "weapon_id": "18050000004",
    "name": "SVD",
    "category": "精确射手步枪",
    "caliber": "7.62x54R",
-   "price_daily": 89100
+   "price_daily": 97200
   },
   {
    "weapon_id": "18050000005",
    "name": "M14",
    "category": "精确射手步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 142400
+   "price_daily": 137125
   },
   {
    "weapon_id": "18050000006",
    "name": "SKS",
    "category": "精确射手步枪",
    "caliber": "7.62x39mm",
-   "price_daily": 35640
+   "price_daily": 40590
   },
   {
    "weapon_id": "18050000007",
    "name": "SR25",
    "category": "精确射手步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 296648
+   "price_daily": 281033
   },
   {
    "weapon_id": "18050000008",
    "name": "SR9",
    "category": "精确射手步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 10800
+   "price_daily": 11250
   },
   {
    "weapon_id": "18050000031",
    "name": "PSG-1",
    "category": "精确射手步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 75600
+   "price_daily": 91800
   },
   {
    "weapon_id": "18050000032",
    "name": "Marlin杠杆步枪",
    "category": "精确射手步枪",
    "caliber": "45-70 Govt",
-   "price_daily": 44055
+   "price_daily": 42535
   },
   {
    "weapon_id": "18050000033",
@@ -414,28 +414,28 @@
    "name": "R93",
    "category": "狙击步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 111000
+   "price_daily": 123000
   },
   {
    "weapon_id": "18060000009",
    "name": "M700",
    "category": "狙击步枪",
    "caliber": "7.62x51mm",
-   "price_daily": 108000
+   "price_daily": 120000
   },
   {
    "weapon_id": "18060000011",
    "name": "AWM",
    "category": "狙击步枪",
    "caliber": ".338 Lap Mag",
-   "price_daily": 823579
+   "price_daily": 793899
   },
   {
    "weapon_id": "18060000033",
    "name": "M82",
    "category": "狙击步枪",
    "caliber": ".50 BMG",
-   "price_daily": 237399
+   "price_daily": 267079
   },
   {
    "weapon_id": "18070000002",
@@ -456,7 +456,7 @@
    "name": "沙漠之鹰",
    "category": "手枪",
    "caliber": ".50AE",
-   "price_daily": 15810
+   "price_daily": 10930
   },
   {
    "weapon_id": "18070000005",
@@ -470,7 +470,7 @@
    "name": "93R",
    "category": "手枪",
    "caliber": "9x19mm",
-   "price_daily": 13685
+   "price_daily": 15637
   },
   {
    "weapon_id": "18070000010",
@@ -484,14 +484,14 @@
    "name": "M1911",
    "category": "手枪",
    "caliber": ".45ACP",
-   "price_daily": 9100
+   "price_daily": 10320
   },
   {
    "weapon_id": "18150000001",
    "name": "复合弓",
    "category": "特殊武器",
    "caliber": "",
-   "price_daily": 99000
+   "price_daily": 111000
   }
  ]
 }
