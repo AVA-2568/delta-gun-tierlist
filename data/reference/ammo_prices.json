@@ -2,11 +2,11 @@
  "schema": "ammo-price-daily",
  "currency": "哈夫币",
  "window": {
-  "from": "2026-12-30",
-  "to": "2026-12-30",
+  "from": "2026-12-31",
+  "to": "2026-12-31",
   "days": 1
  },
- "updated_at": "2026-12-30",
+ "updated_at": "2026-12-31",
  "source": "orzice 三角洲小涛查 · 弹药页交易行实时价（泛口径条目按官方目录口径+名称全等唯一匹配）",
  "note": "自动维护：每日 GitHub Actions 抓取 orzice 小涛查实时价；交易行无报价/匹配不上官方目录的弹药为 null（渲染为 —，含赛季限定弹），note 记多源价，非官方数据仅供参考",
  "ammo": [
@@ -57,14 +57,14 @@
    "caliber": "5.56x45mm",
    "name": "CINDER",
    "penetration_level": 4,
-   "price_daily": 1400
+   "price_daily": 1425
   },
   {
    "ammo_item_id": "37100500001",
    "caliber": "5.56x45mm",
    "name": "M995",
    "penetration_level": 5,
-   "price_daily": 4732
+   "price_daily": 4667
   },
   {
    "ammo_item_id": "37110100001",
@@ -141,7 +141,7 @@
    "caliber": "5.45x39mm",
    "name": "BT",
    "penetration_level": 4,
-   "price_daily": 1516
+   "price_daily": 1491
   },
   {
    "ammo_item_id": "37120400002",
@@ -162,14 +162,14 @@
    "caliber": "5.45x39mm",
    "name": "SPALL",
    "penetration_level": 4,
-   "price_daily": 1527
+   "price_daily": 1597
   },
   {
    "ammo_item_id": "37120500001",
    "caliber": "5.45x39mm",
    "name": "BS",
    "penetration_level": 5,
-   "price_daily": 4419
+   "price_daily": 4364
   },
   {
    "ammo_item_id": "37120500003",
@@ -190,14 +190,14 @@
    "caliber": "5.8x42mm",
    "name": "DVP88",
    "penetration_level": 3,
-   "price_daily": 478
+   "price_daily": 493
   },
   {
    "ammo_item_id": "37130400001",
    "caliber": "5.8x42mm",
    "name": "DBP10",
    "penetration_level": 4,
-   "price_daily": 1463
+   "price_daily": 1533
   },
   {
    "ammo_item_id": "37130400002",
@@ -239,7 +239,7 @@
    "caliber": "9x39mm",
    "name": "SP6",
    "penetration_level": 4,
-   "price_daily": 1441
+   "price_daily": 1481
   },
   {
    "ammo_item_id": "37140400002",
@@ -253,7 +253,7 @@
    "caliber": "9x39mm",
    "name": "BP",
    "penetration_level": 5,
-   "price_daily": 4614
+   "price_daily": 4679
   },
   {
    "ammo_item_id": "37150300002",
@@ -267,8 +267,8 @@
    "caliber": "6.8x51mm",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 1484,
-   "note": "orzice 6.8x51mm FMJ=1484; 6.8x51mm FMJ=1484"
+   "price_daily": 1439,
+   "note": "orzice 6.8x51mm FMJ=1529; 6.8x51mm FMJ=1439"
   },
   {
    "ammo_item_id": "37150400002",
@@ -282,8 +282,8 @@
    "caliber": "6.8x51mm",
    "name": "Hybrid",
    "penetration_level": 5,
-   "price_daily": 4789,
-   "note": "orzice 6.8x51mm Hybrid=4789; 6.8x51mm Hybrid=4789"
+   "price_daily": 4599,
+   "note": "orzice 6.8x51mm Hybrid=4694; 6.8x51mm Hybrid=4599"
   },
   {
    "ammo_item_id": "37150500002",
@@ -304,7 +304,7 @@
    "caliber": "12.7x55",
    "name": "PS12A",
    "penetration_level": 3,
-   "price_daily": 589
+   "price_daily": 624
   },
   {
    "ammo_item_id": "37160400001",
@@ -340,16 +340,16 @@
    "caliber": "7.62x51mm",
    "name": "BPZ",
    "penetration_level": 3,
-   "price_daily": 508,
-   "note": "orzice 7.62x51mm BPZ=508; 7.62x51mm BPZ=508"
+   "price_daily": 488,
+   "note": "orzice 7.62x51mm BPZ=508; 7.62x51mm BPZ=488"
   },
   {
    "ammo_item_id": "37170400001",
    "caliber": "7.62x51mm",
    "name": "M80",
    "penetration_level": 4,
-   "price_daily": 1018,
-   "note": "orzice 7.62x51mm M80=1018; 7.62x51mm M80=1018"
+   "price_daily": 978,
+   "note": "orzice 7.62x51mm M80=1018; 7.62x51mm M80=978"
   },
   {
    "ammo_item_id": "37170500001",
@@ -378,24 +378,24 @@
    "caliber": "7.62x54R",
    "name": "T46M",
    "penetration_level": 3,
-   "price_daily": 422,
-   "note": "orzice 7.62x54R T46M=422; 7.62x54R T46M=422"
+   "price_daily": 442,
+   "note": "orzice 7.62x54R T46M=442; 7.62x54R T46M=442"
   },
   {
    "ammo_item_id": "37180400001",
    "caliber": "7.62x54R",
    "name": "LPS",
    "penetration_level": 4,
-   "price_daily": 1490,
-   "note": "orzice 7.62x54R LPS=1490; 7.62x54R LPS=1490"
+   "price_daily": 1450,
+   "note": "orzice 7.62x54R LPS=1530; 7.62x54R LPS=1450"
   },
   {
    "ammo_item_id": "37180500001",
    "caliber": "7.62x54R",
    "name": "BT",
    "penetration_level": 5,
-   "price_daily": 5494,
-   "note": "orzice 7.62x54R BT=5494; 7.62x54R BT=5494"
+   "price_daily": 5254,
+   "note": "orzice 7.62x54R BT=5494; 7.62x54R BT=5254"
   },
   {
    "ammo_item_id": "37180600001",
@@ -409,7 +409,7 @@
    "caliber": ".45ACP",
    "name": "RIP",
    "penetration_level": 0,
-   "price_daily": 665
+   "price_daily": 680
   },
   {
    "ammo_item_id": "37190000002",
@@ -430,36 +430,36 @@
    "caliber": ".45ACP",
    "name": "JHP",
    "penetration_level": 2,
-   "price_daily": 116
+   "price_daily": 111
   },
   {
    "ammo_item_id": "37190300001",
    "caliber": ".45ACP",
    "name": "FMJ",
    "penetration_level": 3,
-   "price_daily": 506
+   "price_daily": 521
   },
   {
    "ammo_item_id": "37190400001",
    "caliber": ".45ACP",
    "name": "AP",
    "penetration_level": 4,
-   "price_daily": 1540
+   "price_daily": 1575
   },
   {
    "ammo_item_id": "37190500001",
    "caliber": ".45ACP",
    "name": "Super",
    "penetration_level": 5,
-   "price_daily": 4807
+   "price_daily": 4872
   },
   {
    "ammo_item_id": "37200000001",
    "caliber": "9x19mm",
    "name": "RIP",
    "penetration_level": 0,
-   "price_daily": 658,
-   "note": "orzice 9x19mm RIP=658; 9x19mm RIP=658"
+   "price_daily": 668,
+   "note": "orzice 9x19mm RIP=668; 9x19mm RIP=708"
   },
   {
    "ammo_item_id": "37200000002",
@@ -481,16 +481,16 @@
    "caliber": "9x19mm",
    "name": "Pst",
    "penetration_level": 2,
-   "price_daily": 30,
-   "note": "orzice 9x19mm Pst=30; 9x19mm Pst=30"
+   "price_daily": 32,
+   "note": "orzice 9x19mm Pst=32; 9x19mm Pst=32"
   },
   {
    "ammo_item_id": "37200300001",
    "caliber": "9x19mm",
    "name": "AP6.3",
    "penetration_level": 3,
-   "price_daily": 351,
-   "note": "orzice 9x19mm AP6.3=351; 9x19mm AP6.3=351"
+   "price_daily": 336,
+   "note": "orzice 9x19mm AP6.3=366; 9x19mm AP6.3=336"
   },
   {
    "ammo_item_id": "37200400001",
@@ -512,7 +512,7 @@
    "caliber": "5.7x28mm",
    "name": "R37.F",
    "penetration_level": 0,
-   "price_daily": 557
+   "price_daily": 597
   },
   {
    "ammo_item_id": "37210100001",
@@ -526,7 +526,7 @@
    "caliber": "5.7x28mm",
    "name": "SS197SR",
    "penetration_level": 2,
-   "price_daily": 97
+   "price_daily": 102
   },
   {
    "ammo_item_id": "37210300001",
@@ -561,35 +561,35 @@
    "caliber": "5.7x28mm",
    "name": "SS190",
    "penetration_level": 5,
-   "price_daily": 4832
+   "price_daily": 4767
   },
   {
    "ammo_item_id": "37220000001",
    "caliber": ".357 Magnum",
    "name": "9号霰射“鼠蛋”",
    "penetration_level": 0,
-   "price_daily": 233
+   "price_daily": 248
   },
   {
    "ammo_item_id": "37220200001",
    "caliber": ".357 Magnum",
    "name": "HP",
    "penetration_level": 2,
-   "price_daily": 152
+   "price_daily": 162
   },
   {
    "ammo_item_id": "37220300001",
    "caliber": ".357 Magnum",
    "name": "JHP",
    "penetration_level": 3,
-   "price_daily": 379
+   "price_daily": 399
   },
   {
    "ammo_item_id": "37220400001",
    "caliber": ".357 Magnum",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 500
+   "price_daily": 1220
   },
   {
    "ammo_item_id": "37230200001",
@@ -603,14 +603,14 @@
    "caliber": ".50AE",
    "name": "JHP",
    "penetration_level": 3,
-   "price_daily": 504
+   "price_daily": 484
   },
   {
    "ammo_item_id": "37230400001",
    "caliber": ".50AE",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 830
+   "price_daily": 920
   },
   {
    "ammo_item_id": "37230500001",
@@ -631,14 +631,14 @@
    "caliber": "12Gauge",
    "name": "8.5毫米鹿弹",
    "penetration_level": 0,
-   "price_daily": 358
+   "price_daily": 333
   },
   {
    "ammo_item_id": "37250000002",
    "caliber": "12Gauge",
    "name": "独头RIP",
    "penetration_level": 0,
-   "price_daily": 128
+   "price_daily": 118
   },
   {
    "ammo_item_id": "37250100001",
@@ -659,7 +659,7 @@
    "caliber": "12Gauge",
    "name": "箭型弹",
    "penetration_level": 3,
-   "price_daily": 478
+   "price_daily": 463
   },
   {
    "ammo_item_id": "37250300002",
@@ -680,7 +680,7 @@
    "caliber": "12Gauge",
    "name": "龙息弹",
    "penetration_level": 0,
-   "price_daily": 2040
+   "price_daily": 2000
   },
   {
    "ammo_item_id": "37250400004",
@@ -701,14 +701,14 @@
    "caliber": "4.6x30mm",
    "name": "Subsonic SX",
    "penetration_level": 3,
-   "price_daily": 462
+   "price_daily": 447
   },
   {
    "ammo_item_id": "37260400001",
    "caliber": "4.6x30mm",
    "name": "FMJ SX",
    "penetration_level": 4,
-   "price_daily": 1070
+   "price_daily": 1095
   },
   {
    "ammo_item_id": "37260400002",
@@ -736,14 +736,14 @@
    "caliber": "",
    "name": "玻纤柳叶箭矢",
    "penetration_level": 3,
-   "price_daily": 709
+   "price_daily": 739
   },
   {
    "ammo_item_id": "37270400001",
    "caliber": "",
    "name": "碳纤维刺骨箭矢",
    "penetration_level": 4,
-   "price_daily": 1854
+   "price_daily": 1924
   },
   {
    "ammo_item_id": "37270500001",
@@ -764,7 +764,7 @@
    "caliber": ".300BLK",
    "name": "V-Max",
    "penetration_level": 3,
-   "price_daily": 422
+   "price_daily": 452
   },
   {
    "ammo_item_id": "37280300002",
@@ -778,7 +778,7 @@
    "caliber": ".300BLK",
    "name": "BCP-FMJ",
    "penetration_level": 4,
-   "price_daily": 1372
+   "price_daily": 1407
   },
   {
    "ammo_item_id": "37280400002",
@@ -792,14 +792,14 @@
    "caliber": ".300BLK",
    "name": "TIV",
    "penetration_level": 4,
-   "price_daily": 1477
+   "price_daily": 1512
   },
   {
    "ammo_item_id": "37280500001",
    "caliber": ".300BLK",
    "name": "TAC-TX",
    "penetration_level": 5,
-   "price_daily": 4818
+   "price_daily": 4968
   },
   {
    "ammo_item_id": "37280500003",
@@ -813,21 +813,21 @@
    "caliber": "45-70 Govt",
    "name": "RN",
    "penetration_level": 0,
-   "price_daily": 464
+   "price_daily": 524
   },
   {
    "ammo_item_id": "37290400001",
    "caliber": "45-70 Govt",
    "name": "FMJ",
    "penetration_level": 4,
-   "price_daily": 1603
+   "price_daily": 1538
   },
   {
    "ammo_item_id": "37290500001",
    "caliber": "45-70 Govt",
    "name": "FTX",
    "penetration_level": 5,
-   "price_daily": 4675
+   "price_daily": 4815
   },
   {
    "ammo_item_id": "37300600001",
